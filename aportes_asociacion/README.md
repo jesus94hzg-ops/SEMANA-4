@@ -44,20 +44,6 @@ en memoria durante la sesión; no hay persistencia entre ejecuciones.
 Ejecutar `python -m unittest -v` para las pruebas automatizadas.
 Para una prueba manual, utilizar cédulas y nombres ficticios:
 
-| Cédula ficticia | Nombre | Cargo | Mes | Valor | Estado |
-| --- | --- | --- | --- | --- | --- |
-| 0000000001 | Ana Perez | Secretaria | 1 | 25 | A |
-| 0000000001 | Ana Perez | Secretaria | 2 | 30 | P |
-| 0000000002 | Luis Ruiz | Auxiliar | 1 | 20 | A |
 
-Se esperan USD 45.00 pagados, USD 30.00 pendientes y promedio general de USD 15.00.
-Introducir además mes 13 como caso inválido y comprobar el mensaje de error.
 
-## Uso de IA
 
-Se utilizó ChatGPT para proponer e implementar la solución en Python,
-documentar el código y generar pruebas. Se solicitó cumplir los requisitos
-de vectores, matrices, registros, dos clases encapsuladas, tipos primitivos,
-validaciones y menú. La revisión técnica se realizó mediante pruebas
-automatizadas y una ejecución de demostración. El estudiante debe reproducir
-las pruebas y explicar la solución en su defensa.
